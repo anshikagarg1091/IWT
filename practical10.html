@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Page</title>
+</head>
+<body>
+  <header><h1>Student Information</h1></header>
+  <nav aria-label="Main navigation">
+    <a href="#details">Details</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="details">
+      <h2>About College</h2>
+      <img src="image.jpg" alt="College building"
+           width="250">
+      <p>Welcome to the student information page.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <form>
+        <label for="student">Student name:</label>
+        <input id="student" type="text" name="student">
+        <br><br>
+        <label for="email">Email address:</label>
+        <input id="email" type="email" name="email">
+        <br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>Student Help Desk</p></footer>
+</body>
+</html>
