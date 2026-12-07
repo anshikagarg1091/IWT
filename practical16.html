@@ -1,0 +1,44 @@
+<!-- Topic: Food Menu using CSS Flexbox -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+<style>
+body { font-family: Arial; }
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.item {
+    width: 200px;
+    padding: 20px;
+    background: lightyellow;
+    text-align: center;
+    border: 1px solid gray;
+}
+.item img {
+    width: 100%;
+    height: 120px;
+}
+</style>
+</head>
+<body>
+<h1 align="center">Our Food Menu</h1>
+<div class="menu">
+    <div class="item">
+        <img src="https://via.placeholder.com/200" alt="Pizza">
+        <h3>Pizza</h3><p>Rs. 200</p>
+    </div>
+    <div class="item">
+        <img src="https://via.placeholder.com/200" alt="Burger">
+        <h3>Burger</h3><p>Rs. 100</p>
+    </div>
+    <div class="item">
+        <img src="https://via.placeholder.com/200" alt="Pasta">
+        <h3>Pasta</h3><p>Rs. 150</p>
+    </div>
+</div>
+</body>
+</html>
