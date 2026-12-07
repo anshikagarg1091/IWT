@@ -1,0 +1,46 @@
+<!-- Topic: Responsive Website with Optimized Images and CSS -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Event</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: teal;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+.gallery img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>College Events</h1>
+</header>
+<h2 align="center">Our Gallery</h2>
+<div class="gallery">
+    <img src="https://via.placeholder.com/300" alt="College event 1" loading="lazy">
+    <img src="https://via.placeholder.com/300" alt="College event 2" loading="lazy">
+    <img src="https://via.placeholder.com/300" alt="College event 3" loading="lazy">
+</div>
+</body>
+</html>
