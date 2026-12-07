@@ -1,0 +1,52 @@
+<!-- Topic: CSS Pseudo Classes and Pseudo Elements -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Selectors</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+}
+button {
+    padding: 12px 25px;
+    background: blue;
+    color: white;
+    border: none;
+}
+button:hover {
+    background: green;
+}
+input:focus {
+    background: lightyellow;
+}
+li:first-child {
+    color: red;
+}
+h1::before {
+    content: "★ ";
+    color: orange;
+}
+h1::after {
+    content: " ★";
+    color: orange;
+}
+p::first-letter {
+    font-size: 30px;
+    color: red;
+}
+</style>
+</head>
+<body>
+<h1>Welcome to CSS</h1>
+<p>This is an example of pseudo elements.</p>
+<input type="text" placeholder="Enter your name">
+<br><br>
+<button>Click Me</button>
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+</body>
+</html>
