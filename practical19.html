@@ -1,0 +1,48 @@
+<!-- Topic: CSS Transforms, Transitions and Keyframe Animations -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+}
+.box {
+    width: 120px;
+    height: 120px;
+    background: coral;
+    margin: 50px auto;
+    transition: transform 1s;
+}
+.box:hover {
+    transform: rotate(45deg) scale(1.2);
+}
+button {
+    padding: 12px 25px;
+    transition: background 0.5s;
+}
+button:hover {
+    background: lightgreen;
+}
+.circle {
+    width: 70px;
+    height: 70px;
+    background: blue;
+    border-radius: 50%;
+    animation: move 3s infinite alternate;
+}
+@keyframes move {
+    from { transform: translateX(0); }
+    to { transform: translateX(250px); }
+}
+</style>
+</head>
+<body>
+<h1>CSS Effects</h1>
+<div class="box"></div>
+<button>Hover Me</button>
+<h2>Animation</h2>
+<div class="circle"></div>
+</body>
+</html>
